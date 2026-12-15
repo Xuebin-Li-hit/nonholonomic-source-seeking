@@ -6,8 +6,6 @@ Supplementary video for **Nonholonomic Source Seeking With a Rotating Sensor: Sa
 
 [Download the video](gazebo_demo.mp4)
 
-The video shows a separately recorded closed-loop Gazebo run with the same initial conditions as S2 in the manuscript. The vehicle passes through a doorway while seeking an indoor source using lidar measurements.
+The video shows a separate 280 s Gazebo run from the initial pose of S2 in the manuscript. The vehicle follows a dividing wall, passes through a 1 m doorway and approaches the indoor source. The controller estimates the safety margin from local lidar scans without a map or knowledge of the source location.
 
-- Simulator: Gazebo Harmonic with ROS 2 Jazzy
-- Video: 42 seconds, 1920 x 1080, 30 fps
-- The playback speed and simulation time are displayed in the video.
+The simulation uses Gazebo Harmonic and ROS 2 Jazzy. The 51.8-second recording is presented at 1920 × 1080 and 30 fps. Simulation time and playback speed appear on screen.
